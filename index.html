@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Honglu Zhang</title>
+<meta name="description" content="Personal academic homepage of Honglu Zhang.">
+<style>
+  :root {
+    --text: #1a1a1a;
+    --muted: #555;
+    --accent: #0b5394;
+    --line: #ddd;
+    --bg: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Georgia, "Times New Roman", "Songti SC", serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.65;
+  }
+  .container { max-width: 780px; margin: 0 auto; padding: 48px 24px 80px; }
+
+  /* ---------- Header ---------- */
+  header { display: flex; gap: 28px; align-items: flex-start; margin-bottom: 36px; }
+  .photo {
+    width: 128px; height: 128px; border-radius: 8px;
+    object-fit: cover; border: 1px solid var(--line); flex-shrink: 0;
+    background: #f2f2f2;
+  }
+  h1 { font-size: 30px; font-weight: 600; letter-spacing: 0.5px; margin-bottom: 6px; }
+  .affiliation { font-size: 16px; color: var(--muted); font-style: italic; }
+  .contact-links { margin-top: 14px; font-size: 14px; font-family: Helvetica, Arial, sans-serif; }
+  .contact-links a { color: var(--accent); text-decoration: none; margin-right: 16px; }
+  .contact-links a:hover { text-decoration: underline; }
+
+  /* ---------- Sections ---------- */
+  section { margin-top: 40px; }
+  h2 {
+    font-size: 19px; font-weight: 600; color: var(--accent);
+    padding-bottom: 6px; border-bottom: 1px solid var(--line); margin-bottom: 16px;
+  }
+  h2 .zh { font-size: 14px; color: var(--muted); font-weight: normal; margin-left: 8px; }
+
+  ul.interests { list-style: none; }
+  ul.interests li { padding-left: 18px; position: relative; margin-bottom: 4px; }
+  ul.interests li::before { content: "•"; position: absolute; left: 0; color: var(--accent); }
+
+  /* ---------- Publications ---------- */
+  .pub { margin-bottom: 22px; }
+  .pub .title { font-weight: 600; }
+  .pub .venue { font-style: italic; color: var(--muted); }
+  .pub .authors { color: var(--muted); }
+  .pub .authors .me { color: var(--text); font-weight: 600; }
+  .pub .links { margin-top: 3px; font-size: 13.5px; font-family: Helvetica, Arial, sans-serif; }
+  .pub .links a { color: var(--accent); text-decoration: none; margin-right: 14px; }
+  .pub .links a:hover { text-decoration: underline; }
+  .note { color: var(--muted); font-size: 14px; }
+
+  /* ---------- Education ---------- */
+  .edu-item { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+  .edu-item .where { flex: 1; }
+  .edu-item .when { color: var(--muted); white-space: nowrap; font-size: 14.5px; }
+  .edu-item .degree { font-weight: 600; }
+  .edu-item .school { color: var(--muted); }
+
+  footer {
+    margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--line);
+    font-size: 13px; color: var(--muted); font-family: Helvetica, Arial, sans-serif;
+  }
+
+  @media (max-width: 560px) {
+    header { flex-direction: column; gap: 18px; }
+    .photo { width: 110px; height: 110px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- ================= Header ================= -->
+  <header>
+    <img class="photo" src="photo.jpg" onerror="this.onerror=null;this.src='https://avatars.githubusercontent.com/u/350954877?v=4';" alt="Photo of Honglu Zhang">
+    <div>
+      <h1>Honglu Zhang <span style="font-weight:400;font-size:20px;">(张鸿露)</span></h1>
+      <!-- TODO: 填入你的单位与身份 -->
+      <p class="affiliation">[Your Department], [Your University]</p>
+      <div class="contact-links">
+        <a href="mailto:[your-email@example.com]">&#9993; Email</a>
+        <a href="https://github.com/HongluZhang" target="_blank">GitHub</a>
+        <!-- TODO: 有 Google Scholar 主页的话换成你的链接 -->
+        <a href="https://scholar.google.com" target="_blank">Google Scholar</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= Research Interests ================= -->
+  <section>
+    <h2>Research Interests</h2>
+    <ul class="interests">
+      <!-- TODO: 换成你真实的研究方向，每行一个 -->
+      <li>Machine learning and its applications</li>
+      <li>[Interest 2]</li>
+      <li>[Interest 3]</li>
+    </ul>
+  </section>
+
+  <!-- ================= Publications ================= -->
+  <section>
+    <h2>Publications</h2>
+
+    <!-- TODO: 按下面的模板复制一份 <div class="pub">…</div> 填入每篇论文 -->
+    <div class="pub">
+      <div class="title">Paper Title: Subtitle If Any</div>
+      <div class="authors"><span class="me">Honglu Zhang</span>, Coauthor One, Coauthor Two</div>
+      <div class="venue">In Proceedings of Example Conference (EXAMPLE), 2026</div>
+      <div class="links">
+        <a href="#">[PDF]</a> <a href="#">[Code]</a> <a href="#">[Project Page]</a> <a href="#">[BibTeX]</a>
+      </div>
+    </div>
+
+    <p class="note">(* denotes equal contribution)</p>
+  </section>
+
+  <!-- ================= Education ================= -->
+  <section>
+    <h2>Education</h2>
+
+    <!-- TODO: 填入教育经历，最新的放最上面 -->
+    <div class="edu-item">
+      <div class="where">
+        <div class="degree">[Degree, e.g. B.Eng. in Computer Science]</div>
+        <div class="school">[University]</div>
+      </div>
+      <div class="when">[20XX &ndash; present]</div>
+    </div>
+
+    <div class="edu-item">
+      <div class="where">
+        <div class="degree">[Previous Degree / High School]</div>
+        <div class="school">[Institution]</div>
+      </div>
+      <div class="when">[20XX &ndash; 20XX]</div>
+    </div>
+  </section>
+
+  <!-- ================= Contact / Misc ================= -->
+  <section>
+    <h2>Contact</h2>
+    <p style="font-family:Helvetica,Arial,sans-serif;font-size:14.5px;">
+      Email: <a href="mailto:[your-email@example.com]" style="color:var(--accent);text-decoration:none;">[your-email@example.com]</a><br>
+      GitHub: <a href="https://github.com/HongluZhang" target="_blank" style="color:var(--accent);text-decoration:none;">github.com/HongluZhang</a>
+    </p>
+  </section>
+
+  <footer>
+    &copy; 2026 Honglu Zhang &middot; Last updated: December 2026
+  </footer>
+
+</div>
+</body>
+</html>
