@@ -43,11 +43,9 @@
   }
   h2 .zh { font-size: 14px; color: var(--muted); font-weight: normal; margin-left: 8px; }
 
-  ul.interests { list-style: none; }
-  ul.interests li { padding-left: 18px; position: relative; margin-bottom: 4px; }
-  ul.interests li::before { content: "•"; position: absolute; left: 0; color: var(--accent); }
+  .note { color: var(--muted); font-size: 14px; }
 
-  /* ---------- Publications ---------- */
+  /* ---------- Publications (hidden until first real paper) ---------- */
   .pub { margin-bottom: 22px; }
   .pub .title { font-weight: 600; }
   .pub .venue { font-style: italic; color: var(--muted); }
@@ -56,14 +54,6 @@
   .pub .links { margin-top: 3px; font-size: 13.5px; font-family: Helvetica, Arial, sans-serif; }
   .pub .links a { color: var(--accent); text-decoration: none; margin-right: 14px; }
   .pub .links a:hover { text-decoration: underline; }
-  .note { color: var(--muted); font-size: 14px; }
-
-  /* ---------- Education ---------- */
-  .edu-item { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
-  .edu-item .where { flex: 1; }
-  .edu-item .when { color: var(--muted); white-space: nowrap; font-size: 14.5px; }
-  .edu-item .degree { font-weight: 600; }
-  .edu-item .school { color: var(--muted); }
 
   footer {
     margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--line);
@@ -83,34 +73,21 @@
   <header>
     <img class="photo" src="photo.jpg" onerror="this.onerror=null;this.src='https://avatars.githubusercontent.com/u/350954877?v=4';" alt="Photo of Honglu Zhang">
     <div>
-      <h1>Honglu Zhang <span style="font-weight:400;font-size:20px;">(张鸿露)</span></h1>
-      <!-- TODO: 填入你的单位与身份 -->
-      <p class="affiliation">[Your Department], [Your University]</p>
+      <h1>Honglu Zhang <span style="font-weight:400;font-size:20px;">(张洪璐)</span></h1>
+      <p class="affiliation">Minzu University of China</p>
       <div class="contact-links">
-        <a href="mailto:[your-email@example.com]">&#9993; Email</a>
+        <a href="mailto:26302276@muc.edu.cn">&#9993; Email</a>
         <a href="https://github.com/HongluZhang" target="_blank">GitHub</a>
-        <!-- TODO: 有 Google Scholar 主页的话换成你的链接 -->
-        <a href="https://scholar.google.com" target="_blank">Google Scholar</a>
       </div>
     </div>
   </header>
 
-  <!-- ================= Research Interests ================= -->
-  <section>
-    <h2>Research Interests</h2>
-    <ul class="interests">
-      <!-- TODO: 换成你真实的研究方向，每行一个 -->
-      <li>Machine learning and its applications</li>
-      <li>[Interest 2]</li>
-      <li>[Interest 3]</li>
-    </ul>
-  </section>
+  <!--
+  ================= Publications =================
+  有真实论文后取消注释本节，并按模板复制 <div class="pub"> 填入每篇论文：
 
-  <!-- ================= Publications ================= -->
   <section>
     <h2>Publications</h2>
-
-    <!-- TODO: 按下面的模板复制一份 <div class="pub">…</div> 填入每篇论文 -->
     <div class="pub">
       <div class="title">Paper Title: Subtitle If Any</div>
       <div class="authors"><span class="me">Honglu Zhang</span>, Coauthor One, Coauthor Two</div>
@@ -119,40 +96,25 @@
         <a href="#">[PDF]</a> <a href="#">[Code]</a> <a href="#">[Project Page]</a> <a href="#">[BibTeX]</a>
       </div>
     </div>
-
     <p class="note">(* denotes equal contribution)</p>
   </section>
+  -->
 
-  <!-- ================= Education ================= -->
+  <!--
+  ================= Education =================
+  想展示教育经历时取消注释本节：
+
   <section>
     <h2>Education</h2>
-
-    <!-- TODO: 填入教育经历，最新的放最上面 -->
     <div class="edu-item">
       <div class="where">
-        <div class="degree">[Degree, e.g. B.Eng. in Computer Science]</div>
-        <div class="school">[University]</div>
+        <div class="degree">[Degree]</div>
+        <div class="school">Minzu University of China</div>
       </div>
       <div class="when">[20XX &ndash; present]</div>
     </div>
-
-    <div class="edu-item">
-      <div class="where">
-        <div class="degree">[Previous Degree / High School]</div>
-        <div class="school">[Institution]</div>
-      </div>
-      <div class="when">[20XX &ndash; 20XX]</div>
-    </div>
   </section>
-
-  <!-- ================= Contact / Misc ================= -->
-  <section>
-    <h2>Contact</h2>
-    <p style="font-family:Helvetica,Arial,sans-serif;font-size:14.5px;">
-      Email: <a href="mailto:[your-email@example.com]" style="color:var(--accent);text-decoration:none;">[your-email@example.com]</a><br>
-      GitHub: <a href="https://github.com/HongluZhang" target="_blank" style="color:var(--accent);text-decoration:none;">github.com/HongluZhang</a>
-    </p>
-  </section>
+  -->
 
   <footer>
     &copy; 2026 Honglu Zhang &middot; Last updated: December 2026
