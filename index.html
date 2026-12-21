@@ -45,6 +45,14 @@
 
   .note { color: var(--muted); font-size: 14px; }
 
+  /* ---------- Bio / Education ---------- */
+  .bio { font-size: 16px; margin-top: 8px; }
+  .edu-item { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+  .edu-item .where { flex: 1; }
+  .edu-item .when { color: var(--muted); white-space: nowrap; font-size: 14.5px; }
+  .edu-item .degree { font-weight: 600; }
+  .edu-item .school { color: var(--muted); }
+
   /* ---------- Publications (hidden until first real paper) ---------- */
   .pub { margin-bottom: 22px; }
   .pub .title { font-weight: 600; }
@@ -82,6 +90,15 @@
     </div>
   </header>
 
+  <!-- ================= About ================= -->
+  <section>
+    <p class="bio">
+      I am a graduate student in Computer Technology at Minzu University of China.
+      My research focuses on database systems.
+      I received my B.S. in Information and Computing Science from Changsha University of Science and Technology in 2026.
+    </p>
+  </section>
+
   <!--
   ================= Publications =================
   有真实论文后取消注释本节，并按模板复制 <div class="pub"> 填入每篇论文：
@@ -100,21 +117,24 @@
   </section>
   -->
 
-  <!--
-  ================= Education =================
-  想展示教育经历时取消注释本节：
-
+  <!-- ================= Education ================= -->
   <section>
     <h2>Education</h2>
     <div class="edu-item">
       <div class="where">
-        <div class="degree">[Degree]</div>
+        <div class="degree">M.Eng. in Computer Technology</div>
         <div class="school">Minzu University of China</div>
       </div>
-      <div class="when">[20XX &ndash; present]</div>
+      <div class="when">2026 &ndash; present</div>
+    </div>
+    <div class="edu-item">
+      <div class="where">
+        <div class="degree">B.S. in Information and Computing Science</div>
+        <div class="school">Changsha University of Science and Technology</div>
+      </div>
+      <div class="when">2022 &ndash; 2026</div>
     </div>
   </section>
-  -->
 
   <footer>
     &copy; 2026 Honglu Zhang &middot; Last updated: December 2026
